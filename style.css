@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background: #141b2d;
+  color: #1e293b;
+  padding: 38px 16px;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  background: #fdfbf7;
+  border-radius: 24px 6px 24px 6px;
+  border-left: 10px solid #eab308;
+  padding: 34px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  color: #141b2d;
+  margin-bottom: 6px;
+}
+
+h1::after {
+  content: "STAFF LEDGER PASS";
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: #a16207;
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-family: 'Fraunces', serif;
+  margin: 28px 0 14px;
+  font-size: 1.3rem;
+  color: #141b2d;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 2px dashed #cbd5e1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+input, select {
+  padding: 11px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 4px 12px 4px 12px;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #eab308;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.78rem;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+.btn-submit {
+  grid-column: span 2;
+  padding: 13px;
+  background: #141b2d;
+  color: #facc15;
+  border: none;
+  border-radius: 4px 14px 4px 14px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: #1e293b;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.stat-card {
+  background: #141b2d;
+  color: #fdfbf7;
+  border-radius: 14px 4px 14px 4px;
+  padding: 16px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 0.72rem;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.stat-card p {
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: #facc15;
+}
+
+.employee-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.employee-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-right: 6px dashed #eab308;
+  border-radius: 12px 4px 12px 4px;
+}
+
+.emp-info p {
+  font-size: 0.86rem;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.badge {
+  background: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #fde047;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+
+.btn-delete {
+  background: transparent;
+  color: #dc2626;
+  border: 1.5px solid #fca5a5;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #64748b;
+  padding: 24px;
+}
+
+@media (max-width: 600px) {
+  form, .stats-grid { grid-template-columns: 1fr; }
+  .btn-submit { grid-column: span 1; }
+  .employee-card { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
